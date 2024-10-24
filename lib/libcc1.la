@@ -38,4 +38,4 @@ dlopen=''
 dlpreopen=''
 
 # Directory that this library needs to be installed in:
-libdir='/home/hdg/Desktop/toolchain/riscv/lib/../lib'
+libdir='/home/premjith/Desktop/bin/uart_fifo_test/riscv-tools/lib/../lib'
